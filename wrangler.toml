@@ -1,0 +1,7 @@
+name = "github-mcp"
+main = "src/index.js"
+compatibility_date = "2026-09-20"
+
+[vars]
+GITHUB_API_BASE = "https://api.github.com"
+GITHUB_OWNER = "adam51-code"
